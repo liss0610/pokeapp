@@ -1,1 +1,1 @@
-nuevo repor jijia
+nuevo readme jijija
